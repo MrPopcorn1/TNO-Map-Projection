@@ -15,7 +15,7 @@ state = {
 			industrial_complex = 1
 			air_base = 1
 			# Minister Pistarini Reservoir
-			5152 = { dam = 1 }
+			# 5152 = { dam = 1 }
 		}
 
 		victory_points = {

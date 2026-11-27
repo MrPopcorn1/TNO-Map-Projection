@@ -12,7 +12,9 @@ state = {
 
 		buildings = {
 			infrastructure = 2
+			#
 
+			5152 = { dam = 1 }
 
 		}
 		
