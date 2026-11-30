@@ -197,8 +197,8 @@ type={
 	dlc_allowed = { has_dlc = "No Compromise, No Surrender" }
 	object={
 		name="chinese_wall"
-		position={
-			-400 -0.8 1560
+		position={ # X Y Z
+			-400 -8.8 1560 # Y was -0.8
 		}
 		rotation={
 			0 0 0 
