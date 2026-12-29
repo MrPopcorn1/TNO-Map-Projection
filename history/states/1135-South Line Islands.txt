@@ -1,0 +1,27 @@
+state={
+	id=1135
+	name="SOUTH_LINE_ISLANDS"
+	manpower=1 #Uninhabited Islands
+	state_category = small_island
+
+	history={
+		owner = USA
+		add_core_of = HAW
+		buildings = {
+			infrastructure = 1
+			#
+			19958 = {
+				naval_base = 1
+			}
+			19984 = {
+				naval_base = 1
+			}
+		}
+	}
+	
+	provinces={
+		 19958 19984 
+	}
+
+	local_supplies=0.0 
+}

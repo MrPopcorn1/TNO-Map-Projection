@@ -1,0 +1,32 @@
+state={
+	id=1144
+	name="RIAU_ISLANDS"
+	resources={
+		aluminium=12
+		rubber=8
+	}
+
+	history={
+		owner = INS
+		add_core_of = SSI
+		set_resistance = 0
+		set_compliance = 60
+		buildings = {
+			infrastructure = 1
+			12113 = {
+				naval_base = 1
+			}
+			4236 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		12113 19213
+	}
+	manpower = 73000
+	state_category = small_island
+
+	local_supplies=0.0 
+}

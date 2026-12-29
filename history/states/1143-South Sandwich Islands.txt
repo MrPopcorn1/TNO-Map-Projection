@@ -1,0 +1,23 @@
+state={
+	id=1143
+	name="SOUTH_SANDWICH_ISLANDS"
+	manpower=1
+	state_category = tiny_island
+	
+	history=
+	{
+		owner = ENG
+		buildings = {
+			16455 = {
+				naval_base = 1
+			}
+		}
+		add_claim_by = ARG
+	}
+	
+	provinces={
+		16455
+	}
+
+	local_supplies=0.0 
+}

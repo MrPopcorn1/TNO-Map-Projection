@@ -1,0 +1,28 @@
+state={
+	id=1140
+	name="NZL_OUTLYING_ISLANDS"
+	manpower=1
+	state_category = tiny_island
+
+	history={
+		owner = NZL
+		add_core_of = NZL
+		buildings = {
+			824 = {
+				naval_base = 1
+			}
+			16385 = {
+				naval_base = 1
+			}
+			19939 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		824 16385 19938 19941
+	}
+
+	local_supplies=0.0 
+}

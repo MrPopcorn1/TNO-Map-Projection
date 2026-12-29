@@ -1,0 +1,21 @@
+state={
+	id=1138
+	name="CROZET_ISLANDS"
+	manpower=1
+	state_category = tiny_island
+
+	history={
+		owner = FRA
+		buildings = {
+			16457 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		16457
+	}
+
+	local_supplies=0.0 
+}

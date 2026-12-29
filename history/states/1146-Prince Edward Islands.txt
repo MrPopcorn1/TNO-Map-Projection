@@ -1,0 +1,21 @@
+state={
+	id=1146
+	name="PRINCE_EDWARD_ISLANDS"
+	manpower=1
+	state_category = tiny_island
+
+	history={
+		owner = ENG
+		buildings = {
+			16456 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		16456
+	}
+
+	local_supplies=0.0 
+}

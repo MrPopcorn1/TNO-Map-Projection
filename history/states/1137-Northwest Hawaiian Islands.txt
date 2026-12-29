@@ -1,0 +1,17 @@
+state = {
+	id =1137
+	name = "NORTHWEST_HAWAIIAN_ISLANDS"
+	manpower = 1 #Uninhabited
+	state_category = tiny_island
+
+	history={
+		owner = USA
+		add_core_of = HAW
+	}
+	
+	provinces={
+		 19996 20001
+	}
+
+	local_supplies=0.0 
+}

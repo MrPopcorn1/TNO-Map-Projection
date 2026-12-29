@@ -1,0 +1,27 @@
+state= { 
+	id=1134
+	name="STATE_TONGA"
+	manpower = 76000
+	
+	state_category = tiny_island
+
+	history= {
+		owner = ENG
+		add_core_of = FIJ
+		buildings = {
+			infrastructure = 1
+			19967 = {
+				naval_base = 1
+			}
+			19957 = {
+				naval_base = 1
+			}
+		}
+
+	}
+	provinces={
+		19957 19967 19981
+	}
+
+	local_supplies=5.0 
+}

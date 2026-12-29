@@ -1,0 +1,23 @@
+state={
+	id=1142
+	name="SPRATLY_ISLANDS"
+	manpower=1
+	state_category = small_island
+
+	history={
+		owner = FRA
+		add_claim_by = FRA
+		add_claim_by = CHI
+		buildings = {
+			14715 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		19950
+	}
+
+	local_supplies=0.0 
+}
