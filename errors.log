@@ -1,0 +1,31 @@
+World map warnings: 
+
+[Province 17001] One-pixel province color found at 1387, 140.
+[Province 17001] One-pixel province color found at 1385, 142.
+[Province 19947] Province 19947 doesn't exist on map.
+[State 1112] State 1112 is too large: 284x2547.
+[Province 6668, State 17] In state 17, province 6668 are not belong to same strategic region as other provinces.
+[Province 4888, State 283] In state 283, province 4888 are not belong to same strategic region as other provinces.
+[Province 19939, State 284] In state 284, province 19939 are not belong to same strategic region as other provinces.
+[Province 14715, State 327] In state 327, province 14715 are not belong to same strategic region as other provinces.
+[Province 12982, Province 14910, Province 14912, State 512] In state 512, province 12982, 14910, 14912 are not belong to same strategic region as other provinces.
+[Province 19945, State 543] In state 543, province 19945 are not belong to same strategic region as other provinces.
+[Province 1153, Province 19454, State 600] In state 600, province 1153, 19454 are not belong to same strategic region as other provinces.
+[Province 10755, State 601] In state 601, province 10755 are not belong to same strategic region as other provinces.
+[Province 4114, Province 11816, State 607] In state 607, province 4114, 11816 are not belong to same strategic region as other provinces.
+[Province 6969, State 609] In state 609, province 6969 are not belong to same strategic region as other provinces.
+[Province 19586, State 614] In state 614, province 19586 are not belong to same strategic region as other provinces.
+[Province 19391, State 617] In state 617, province 19391 are not belong to same strategic region as other provinces.
+[Province 13043, State 633] In state 633, province 13043 are not belong to same strategic region as other provinces.
+[Province 4561, Province 7812, State 715] In state 715, province 4561, 7812 are not belong to same strategic region as other provinces.
+[Province 8055, State 746] In state 746, province 8055 are not belong to same strategic region as other provinces.
+[Province 19401, State 756] In state 756, province 19401 are not belong to same strategic region as other provinces.
+[Province 16859, State 757] In state 757, province 16859 are not belong to same strategic region as other provinces.
+[Province 14198, State 899] In state 899, province 14198 are not belong to same strategic region as other provinces.
+[Province 6067, State 918] In state 918, province 6067 are not belong to same strategic region as other provinces.
+[Province 5152, Province 5219, Province 12970, Province 14918, Province 14944, Province 14949, Province 14950, Province 14955, State 958] In state 958, province 5152, 5219, 12970, 14918, 14944, 14949, 14950, 14955 are not belong to same strategic region as other provinces.
+[Province 1036, Province 7637, Province 9959, Province 19847, State 1036] In state 1036, province 1036, 7637, 9959, 19847 are not belong to same strategic region as other provinces.
+[Province 4939, Province 19593, State 1045] In state 1045, province 4939, 19593 are not belong to same strategic region as other provinces.
+[Province 4236, State 1055] In state 1055, province 4236 are not belong to same strategic region as other provinces.
+[Province 19940, State 1081] In state 1081, province 19940 are not belong to same strategic region as other provinces.
+[Province 19947, State 1112] In state 1112, province 19947 are not belong to same strategic region as other provinces.
