@@ -3,7 +3,7 @@ strategic_region={
 	id=72
 	name="STRATEGICREGION_72"
 	provinces={
-		4236 5539 5589 5615 5641 7384 7396 12113 15703 19213
+		5539 5589 5615 5641 7384 7396 12113 15703 19213
 	}
 	naval_terrain=water_fjords
 	weather={

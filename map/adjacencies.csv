@@ -28,7 +28,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 19967;19981;sea;1487;-1;-1;-1;-1;;fiji islands
 19938;824;sea;16570;-1;-1;-1;-1;;southern nzl islands
 19941;824;sea;16570;-1;-1;-1;-1;;southern nzl islands
-19940;16385;sea;16517;-1;-1;-1;-1;;southern nzl islands
+19940;14715;sea;3020;-1;-1;-1;-1;;Spratly islands
 13025;19966;sea;8568;-1;-1;-1;-1;;Iwo Jima Islands
 19948;19949;sea;8627;-1;-1;-1;-1;;Amsterdam Islands
 19976;19964;sea;2427;-1;-1;-1;-1;;Cook Islands
